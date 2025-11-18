@@ -1,0 +1,14 @@
+# IntelliJ IDEA
+*.iml
+.idea/
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
